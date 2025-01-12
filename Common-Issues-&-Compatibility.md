@@ -42,4 +42,35 @@ Older versions of Qt (pre-6.2) lack support for certain features and optimizatio
 
 If you still encounter issues after updating Qt and the configuration file, ensure that your system's hardware acceleration is properly configured for Wayland or Xorg.
 
+# Can't login
+If you're unable to log in, there could be several reasons for the problem. Here's a breakdown of the most likely causes and solutions:
+## Incorrect Username or Password
+The most common reason for login issues is entering the wrong username or password. Double-check what you've entered.
+## Coming from the KDE Store?
+If you downloaded the theme from the KDE Store, first, thank you for reading the warning and visiting this page! As mentioned in the warning, you can log in using the default credentials provided below:
+Default username:``churchy``
+Default password:``123123``
+These credentials are only for users who installed the theme via the KDE Store.
+## Check or Change Credentials
+For those who can't log in and want to verify or update their credentials, follow these steps:
+```
+/usr/share/sddm/themes/genshin-sddm-theme/components/credentials.txt
+```
+Add or update the username and password in this file.
+Here’s an example of how the file looks:
+```
+username1:password1
+username2:password2
+```
+## Security Note
+I understand that storing credentials in plain text without encoding is neither safe nor ideal. Unfortunately, QML currently doesn't support encoding, but I'm working on a better solution to address this limitation.
+
+For now:
+- Credentials stored in ``credentials.txt`` are safe since they require sudo permissions to access or modify.
+- Rest assured that I will release an update as soon as I find a more secure method for handling credentials.
+
+I apologize for any inconvenience this may have caused. Thank you for your patience and understanding as I work to improve the theme! 😊
+
+
+
 
