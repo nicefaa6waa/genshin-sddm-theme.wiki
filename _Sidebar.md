@@ -1,4 +1,3 @@
 - [Common Issues](Common-Issues)
-  - [Installation Problems](Installation-Problems)
-  - [Theme Not Displaying](Theme-Not-Displaying)
-- [Configuration Settings](Configuration-Settings)
+  - [Resolution Issue](Installation-Problems)
+  - [Videos are not playing](Videos-stuck)
