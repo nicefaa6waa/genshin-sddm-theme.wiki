@@ -71,7 +71,7 @@ For now:
 
 I apologize for any inconvenience this may have caused. Thank you for your patience and understanding as I work to improve the theme! 😊
 
-#Compatibility for Your Distribution
+# Compatibility for Your Distribution
 Unfortunately, this theme is mostly compatible with Arch and Debian-based systems.
 
 You are free to manually install the dependencies for your distribution and try it out, but the installation script currently supports only these two families of Linux distributions.
