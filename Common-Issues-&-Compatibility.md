@@ -71,6 +71,14 @@ For now:
 
 I apologize for any inconvenience this may have caused. Thank you for your patience and understanding as I work to improve the theme! 😊
 
+#Compatibility for Your Distribution
+Unfortunately, this theme is mostly compatible with Arch and Debian-based systems.
+
+You are free to manually install the dependencies for your distribution and try it out, but the installation script currently supports only these two families of Linux distributions.
+
+I understand the importance of broader compatibility, and I plan to expand support for more distributions in the future. However, this may take some time as I’m working solo on this project while also managing my studies as a university student.
+
+Thank you for your understanding and patience! 😊
 
 
 
