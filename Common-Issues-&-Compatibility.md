@@ -80,5 +80,28 @@ I understand the importance of broader compatibility, and I plan to expand suppo
 
 Thank you for your understanding and patience! 😊
 
+# Column/Row Error
+The Column/Row error issue arises because the theme I created was based on another theme that had serious issues with columns and rows. As a result, this theme is optimized to work best with a resolution of 1920x1080 and resolutions close to that.
+
+However, don't worry—the installation script already checks for your screen resolution and prompts you to adjust it if necessary.
+
+## Resolution Change
+Keep in mind that the installation script only changes the resolution specifically for the SDDM theme. It will set the theme to fullscreen no matter what resolution you're using, ensuring that the theme runs correctly.
+
+For optimal results, it's recommended to use a resolution that fits your display's aspect ratio:
+
+- For 16:9 aspect ratio, the best resolution is 1920x1080.
+- For 16:10 aspect ratio, the best resolution is 1920x1200.
+
+## Manual Resolution Change
+While it’s possible to manually adjust the resolution for SDDM, I don't recommend doing it manually through xrandr commands in your Xorg scripts. This could lead to significant issues. Instead, use the theme installer to change the resolution for the theme, or simply add your own custom xrandr settings to your Xorg script if you prefer.
+
+## Current Status of Column/Row Errors
+Column and row errors mostly don’t affect functionality and are being addressed in ongoing optimization fixes. As of today, most of these errors have already been resolved, but I may rewrite the entire theme based on a different, more compatible one in the future to improve compatibility even further.
+
+However, as I mentioned earlier, I don’t have a lot of time recently, so this may take some time.
+
+Thank you for your patience and support while I continue to improve the theme! 😊
+
 
 
