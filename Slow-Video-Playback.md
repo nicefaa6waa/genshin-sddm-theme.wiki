@@ -1,5 +1,3 @@
-# Slow Video Playback  
-
 If the door animation video and background video are playing slowly, this issue is likely caused by using an older version of Qt. To fix this:
 
 ## Update the Configuration File  
