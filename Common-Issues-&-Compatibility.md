@@ -1,3 +1,3 @@
-    I know most of you love this theme, and I truly appreciate your support! However, making it compatible with every setup is a challenging task. Currently, the theme is mostly compatible with Arch and Debian-based systems. This wiki page covers the most common issues and their fixes. In the future, I'll also migrate configuration settings from the README to this page for better accessibility.
+  I know most of you love this theme, and I truly appreciate your support! However, making it compatible with every setup is a challenging task. Currently, the theme is mostly compatible with Arch and Debian-based systems. This wiki page covers the most common issues and their fixes. In the future, I'll also migrate configuration settings from the README to this page for better accessibility.
 
 Thank you for using my theme and motivating me to keep improving it! <3
