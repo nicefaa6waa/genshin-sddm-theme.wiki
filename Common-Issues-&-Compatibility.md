@@ -103,5 +103,21 @@ However, as I mentioned earlier, I don’t have a lot of time recently, so this 
 
 Thank you for your patience and support while I continue to improve the theme! 😊
 
+# Cannot Protect Module
+This issue occurs when the module hasn’t been registered properly. It’s usually related to incorrect dependencies, especially if you installed them manually.
+
+## Cause of the Issue
+The "Cannot protect module" error is often caused by faulty installations of Qt plugins, especially when dependencies aren’t installed correctly or are missing. This issue typically arises when dependencies are installed manually rather than through the proper package manager.
+
+## Solution: Reinstall the Qt Plugin
+To fix this issue, you can force reinstall the Qt plugin that's causing the problem. For example, if the error is related to QtQuickControls 2, you can use the following command on Arch-based systems:
+```
+sudo pacman -S qt5-quickcontrols2 --overwrite '*'
+```
+This command forces the reinstallation of the ``qt5-quickcontrols2`` package, ensuring that all necessary files are correctly installed. The ``--overwrite '*'`` flag ensures that any conflicting or missing files are replaced.
+
+
+
+
 
 
