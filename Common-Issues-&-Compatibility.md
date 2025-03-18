@@ -50,6 +50,7 @@ The most common reason for login issues is entering the wrong username or passwo
 If you downloaded the theme from the KDE Store, first, thank you for reading the warning and visiting this page! As mentioned in the warning, you can log in using the default credentials provided below:
 Default username:``churchy``
 Default password:``123123``
+(These default credentials are only valid for KDE version of the theme)
 These credentials are only for users who installed the theme via the KDE Store.
 ## Check or Change Credentials
 For those who can't log in and want to verify or update their credentials, follow these steps:
